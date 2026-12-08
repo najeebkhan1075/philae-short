@@ -1,0 +1,126 @@
+{
+ "full_duration": 64.194583,
+ "sentence_sum_raw": 70.685499,
+ "scale": 0.9081718868533417,
+ "sentences": [
+  {
+   "sentence": "A fridge-sized robot landed on a comet, bounced twice, vanished into shadow, then phoned home seven months later.",
+   "start": 0.0,
+   "end": 5.801,
+   "duration": 5.801,
+   "words": 18
+  },
+  {
+   "sentence": "In November twenty fourteen, Europe's Rosetta spacecraft reached comet sixty-seven P after a ten-year journey.",
+   "start": 5.801,
+   "end": 11.44,
+   "duration": 5.639,
+   "words": 15
+  },
+  {
+   "sentence": "Its little lander, Philae, let go and fell slowly toward the icy surface for seven hours.",
+   "start": 11.44,
+   "end": 16.003,
+   "duration": 4.563,
+   "words": 16
+  },
+  {
+   "sentence": "It touched down exactly where planned.",
+   "start": 16.003,
+   "end": 17.875,
+   "duration": 1.872,
+   "words": 6
+  },
+  {
+   "sentence": "Then its anchoring harpoons and hold-down thruster both failed.",
+   "start": 17.875,
+   "end": 20.931,
+   "duration": 3.056,
+   "words": 9
+  },
+  {
+   "sentence": "In gravity so weak, Philae rebounded a kilometre high and bounced across the comet for two hours.",
+   "start": 20.931,
+   "end": 25.413,
+   "duration": 4.482,
+   "words": 17
+  },
+  {
+   "sentence": "Luckily, it survived the first soft landing on a comet.",
+   "start": 25.413,
+   "end": 28.146,
+   "duration": 2.733,
+   "words": 10
+  },
+  {
+   "sentence": "Unluckily, it stopped tilted beside a cliff, mostly in shadow.",
+   "start": 28.146,
+   "end": 31.229,
+   "duration": 3.083,
+   "words": 10
+  },
+  {
+   "sentence": "With little sunlight for its solar panels, Philae raced its battery for sixty-four hours.",
+   "start": 31.229,
+   "end": 35.522,
+   "duration": 4.294,
+   "words": 14
+  },
+  {
+   "sentence": "It photographed the surface, sniffed organic compounds, and beamed precious data five hundred and ten million kilometres home.",
+   "start": 35.522,
+   "end": 41.054,
+   "duration": 5.532,
+   "words": 18
+  },
+  {
+   "sentence": "It was like dropping your phone behind a sofa in the shade, then texting everything before the battery died.",
+   "start": 41.054,
+   "end": 45.186,
+   "duration": 4.132,
+   "words": 19
+  },
+  {
+   "sentence": "Then Philae fell silent and slept, while the comet carried it closer to the Sun.",
+   "start": 45.186,
+   "end": 48.996,
+   "duration": 3.809,
+   "words": 15
+  },
+  {
+   "sentence": "In June twenty fifteen, sunlight finally reached it, and the lost lander woke and called Rosetta again.",
+   "start": 48.996,
+   "end": 53.666,
+   "duration": 4.67,
+   "words": 17
+  },
+  {
+   "sentence": "The calls faded that July.",
+   "start": 53.666,
+   "end": 55.323,
+   "duration": 1.657,
+   "words": 5
+  },
+  {
+   "sentence": "A year later, Rosetta photographed Philae lying on its side in a crack.",
+   "start": 55.323,
+   "end": 58.648,
+   "duration": 3.325,
+   "words": 13
+  },
+  {
+   "sentence": "Soon afterwards, Rosetta ended its mission nearby.",
+   "start": 58.648,
+   "end": 61.112,
+   "duration": 2.464,
+   "words": 7
+  },
+  {
+   "sentence": "The little robot had bounced, hidden, and still made history.",
+   "start": 61.112,
+   "end": 64.195,
+   "duration": 3.083,
+   "words": 10
+  }
+ ]
+}

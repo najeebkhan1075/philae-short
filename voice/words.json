@@ -1,0 +1,1097 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.09
+ },
+ {
+  "word": "fridge-sized",
+  "start": 0.13,
+  "end": 0.714
+ },
+ {
+  "word": "robot",
+  "start": 0.754,
+  "end": 1.023
+ },
+ {
+  "word": "landed",
+  "start": 1.063,
+  "end": 1.378
+ },
+ {
+  "word": "on",
+  "start": 1.418,
+  "end": 1.552
+ },
+ {
+  "word": "a",
+  "start": 1.592,
+  "end": 1.682
+ },
+ {
+  "word": "comet,",
+  "start": 1.722,
+  "end": 2.037
+ },
+ {
+  "word": "bounced",
+  "start": 2.077,
+  "end": 2.436
+ },
+ {
+  "word": "twice,",
+  "start": 2.476,
+  "end": 2.79
+ },
+ {
+  "word": "vanished",
+  "start": 2.83,
+  "end": 3.235
+ },
+ {
+  "word": "into",
+  "start": 3.275,
+  "end": 3.499
+ },
+ {
+  "word": "shadow,",
+  "start": 3.539,
+  "end": 3.899
+ },
+ {
+  "word": "then",
+  "start": 3.939,
+  "end": 4.163
+ },
+ {
+  "word": "phoned",
+  "start": 4.203,
+  "end": 4.518
+ },
+ {
+  "word": "home",
+  "start": 4.558,
+  "end": 4.782
+ },
+ {
+  "word": "seven",
+  "start": 4.822,
+  "end": 5.092
+ },
+ {
+  "word": "months",
+  "start": 5.132,
+  "end": 5.446
+ },
+ {
+  "word": "later.",
+  "start": 5.486,
+  "end": 5.801
+ },
+ {
+  "word": "In",
+  "start": 5.801,
+  "end": 5.938
+ },
+ {
+  "word": "November",
+  "start": 5.978,
+  "end": 6.39
+ },
+ {
+  "word": "twenty",
+  "start": 6.43,
+  "end": 6.75
+ },
+ {
+  "word": "fourteen,",
+  "start": 6.79,
+  "end": 7.248
+ },
+ {
+  "word": "Europe's",
+  "start": 7.288,
+  "end": 7.699
+ },
+ {
+  "word": "Rosetta",
+  "start": 7.739,
+  "end": 8.106
+ },
+ {
+  "word": "spacecraft",
+  "start": 8.146,
+  "end": 8.649
+ },
+ {
+  "word": "reached",
+  "start": 8.689,
+  "end": 9.055
+ },
+ {
+  "word": "comet",
+  "start": 9.095,
+  "end": 9.369
+ },
+ {
+  "word": "sixty-seven",
+  "start": 9.409,
+  "end": 9.959
+ },
+ {
+  "word": "P",
+  "start": 9.999,
+  "end": 10.09
+ },
+ {
+  "word": "after",
+  "start": 10.13,
+  "end": 10.405
+ },
+ {
+  "word": "a",
+  "start": 10.445,
+  "end": 10.536
+ },
+ {
+  "word": "ten-year",
+  "start": 10.576,
+  "end": 10.988
+ },
+ {
+  "word": "journey.",
+  "start": 11.028,
+  "end": 11.44
+ },
+ {
+  "word": "Its",
+  "start": 11.44,
+  "end": 11.616
+ },
+ {
+  "word": "little",
+  "start": 11.656,
+  "end": 11.964
+ },
+ {
+  "word": "lander,",
+  "start": 12.004,
+  "end": 12.356
+ },
+ {
+  "word": "Philae,",
+  "start": 12.396,
+  "end": 12.749
+ },
+ {
+  "word": "let",
+  "start": 12.789,
+  "end": 12.965
+ },
+ {
+  "word": "go",
+  "start": 13.005,
+  "end": 13.137
+ },
+ {
+  "word": "and",
+  "start": 13.177,
+  "end": 13.353
+ },
+ {
+  "word": "fell",
+  "start": 13.393,
+  "end": 13.613
+ },
+ {
+  "word": "slowly",
+  "start": 13.653,
+  "end": 13.961
+ },
+ {
+  "word": "toward",
+  "start": 14.001,
+  "end": 14.31
+ },
+ {
+  "word": "the",
+  "start": 14.35,
+  "end": 14.526
+ },
+ {
+  "word": "icy",
+  "start": 14.566,
+  "end": 14.742
+ },
+ {
+  "word": "surface",
+  "start": 14.782,
+  "end": 15.134
+ },
+ {
+  "word": "for",
+  "start": 15.174,
+  "end": 15.35
+ },
+ {
+  "word": "seven",
+  "start": 15.39,
+  "end": 15.654
+ },
+ {
+  "word": "hours.",
+  "start": 15.694,
+  "end": 16.003
+ },
+ {
+  "word": "It",
+  "start": 16.003,
+  "end": 16.131
+ },
+ {
+  "word": "touched",
+  "start": 16.171,
+  "end": 16.514
+ },
+ {
+  "word": "down",
+  "start": 16.554,
+  "end": 16.769
+ },
+ {
+  "word": "exactly",
+  "start": 16.809,
+  "end": 17.152
+ },
+ {
+  "word": "where",
+  "start": 17.192,
+  "end": 17.449
+ },
+ {
+  "word": "planned.",
+  "start": 17.489,
+  "end": 17.875
+ },
+ {
+  "word": "Then",
+  "start": 17.875,
+  "end": 18.088
+ },
+ {
+  "word": "its",
+  "start": 18.128,
+  "end": 18.299
+ },
+ {
+  "word": "anchoring",
+  "start": 18.339,
+  "end": 18.767
+ },
+ {
+  "word": "harpoons",
+  "start": 18.807,
+  "end": 19.192
+ },
+ {
+  "word": "and",
+  "start": 19.232,
+  "end": 19.403
+ },
+ {
+  "word": "hold-down",
+  "start": 19.443,
+  "end": 19.87
+ },
+ {
+  "word": "thruster",
+  "start": 19.91,
+  "end": 20.295
+ },
+ {
+  "word": "both",
+  "start": 20.335,
+  "end": 20.549
+ },
+ {
+  "word": "failed.",
+  "start": 20.589,
+  "end": 20.931
+ },
+ {
+  "word": "In",
+  "start": 20.931,
+  "end": 21.048
+ },
+ {
+  "word": "gravity",
+  "start": 21.088,
+  "end": 21.402
+ },
+ {
+  "word": "so",
+  "start": 21.442,
+  "end": 21.559
+ },
+ {
+  "word": "weak,",
+  "start": 21.599,
+  "end": 21.835
+ },
+ {
+  "word": "Philae",
+  "start": 21.875,
+  "end": 22.149
+ },
+ {
+  "word": "rebounded",
+  "start": 22.189,
+  "end": 22.581
+ },
+ {
+  "word": "a",
+  "start": 22.621,
+  "end": 22.7
+ },
+ {
+  "word": "kilometre",
+  "start": 22.74,
+  "end": 23.132
+ },
+ {
+  "word": "high",
+  "start": 23.172,
+  "end": 23.368
+ },
+ {
+  "word": "and",
+  "start": 23.408,
+  "end": 23.564
+ },
+ {
+  "word": "bounced",
+  "start": 23.604,
+  "end": 23.918
+ },
+ {
+  "word": "across",
+  "start": 23.958,
+  "end": 24.233
+ },
+ {
+  "word": "the",
+  "start": 24.273,
+  "end": 24.429
+ },
+ {
+  "word": "comet",
+  "start": 24.469,
+  "end": 24.705
+ },
+ {
+  "word": "for",
+  "start": 24.745,
+  "end": 24.901
+ },
+ {
+  "word": "two",
+  "start": 24.941,
+  "end": 25.098
+ },
+ {
+  "word": "hours.",
+  "start": 25.138,
+  "end": 25.413
+ },
+ {
+  "word": "Luckily,",
+  "start": 25.413,
+  "end": 25.794
+ },
+ {
+  "word": "it",
+  "start": 25.834,
+  "end": 25.961
+ },
+ {
+  "word": "survived",
+  "start": 26.001,
+  "end": 26.383
+ },
+ {
+  "word": "the",
+  "start": 26.423,
+  "end": 26.592
+ },
+ {
+  "word": "first",
+  "start": 26.632,
+  "end": 26.886
+ },
+ {
+  "word": "soft",
+  "start": 26.926,
+  "end": 27.138
+ },
+ {
+  "word": "landing",
+  "start": 27.178,
+  "end": 27.517
+ },
+ {
+  "word": "on",
+  "start": 27.557,
+  "end": 27.684
+ },
+ {
+  "word": "a",
+  "start": 27.724,
+  "end": 27.809
+ },
+ {
+  "word": "comet.",
+  "start": 27.849,
+  "end": 28.146
+ },
+ {
+  "word": "Unluckily,",
+  "start": 28.146,
+  "end": 28.621
+ },
+ {
+  "word": "it",
+  "start": 28.661,
+  "end": 28.791
+ },
+ {
+  "word": "stopped",
+  "start": 28.831,
+  "end": 29.177
+ },
+ {
+  "word": "tilted",
+  "start": 29.217,
+  "end": 29.519
+ },
+ {
+  "word": "beside",
+  "start": 29.559,
+  "end": 29.862
+ },
+ {
+  "word": "a",
+  "start": 29.902,
+  "end": 29.988
+ },
+ {
+  "word": "cliff,",
+  "start": 30.028,
+  "end": 30.331
+ },
+ {
+  "word": "mostly",
+  "start": 30.371,
+  "end": 30.673
+ },
+ {
+  "word": "in",
+  "start": 30.713,
+  "end": 30.843
+ },
+ {
+  "word": "shadow.",
+  "start": 30.883,
+  "end": 31.229
+ },
+ {
+  "word": "With",
+  "start": 31.229,
+  "end": 31.438
+ },
+ {
+  "word": "little",
+  "start": 31.478,
+  "end": 31.772
+ },
+ {
+  "word": "sunlight",
+  "start": 31.812,
+  "end": 32.189
+ },
+ {
+  "word": "for",
+  "start": 32.229,
+  "end": 32.397
+ },
+ {
+  "word": "its",
+  "start": 32.437,
+  "end": 32.605
+ },
+ {
+  "word": "solar",
+  "start": 32.645,
+  "end": 32.896
+ },
+ {
+  "word": "panels,",
+  "start": 32.936,
+  "end": 33.272
+ },
+ {
+  "word": "Philae",
+  "start": 33.312,
+  "end": 33.605
+ },
+ {
+  "word": "raced",
+  "start": 33.645,
+  "end": 33.897
+ },
+ {
+  "word": "its",
+  "start": 33.937,
+  "end": 34.104
+ },
+ {
+  "word": "battery",
+  "start": 34.144,
+  "end": 34.48
+ },
+ {
+  "word": "for",
+  "start": 34.52,
+  "end": 34.688
+ },
+ {
+  "word": "sixty-four",
+  "start": 34.728,
+  "end": 35.189
+ },
+ {
+  "word": "hours.",
+  "start": 35.229,
+  "end": 35.522
+ },
+ {
+  "word": "It",
+  "start": 35.522,
+  "end": 35.637
+ },
+ {
+  "word": "photographed",
+  "start": 35.677,
+  "end": 36.174
+ },
+ {
+  "word": "the",
+  "start": 36.214,
+  "end": 36.366
+ },
+ {
+  "word": "surface,",
+  "start": 36.406,
+  "end": 36.75
+ },
+ {
+  "word": "sniffed",
+  "start": 36.79,
+  "end": 37.096
+ },
+ {
+  "word": "organic",
+  "start": 37.136,
+  "end": 37.441
+ },
+ {
+  "word": "compounds,",
+  "start": 37.481,
+  "end": 37.902
+ },
+ {
+  "word": "and",
+  "start": 37.942,
+  "end": 38.094
+ },
+ {
+  "word": "beamed",
+  "start": 38.134,
+  "end": 38.402
+ },
+ {
+  "word": "precious",
+  "start": 38.442,
+  "end": 38.786
+ },
+ {
+  "word": "data",
+  "start": 38.826,
+  "end": 39.017
+ },
+ {
+  "word": "five",
+  "start": 39.057,
+  "end": 39.248
+ },
+ {
+  "word": "hundred",
+  "start": 39.288,
+  "end": 39.593
+ },
+ {
+  "word": "and",
+  "start": 39.633,
+  "end": 39.786
+ },
+ {
+  "word": "ten",
+  "start": 39.826,
+  "end": 39.979
+ },
+ {
+  "word": "million",
+  "start": 40.019,
+  "end": 40.324
+ },
+ {
+  "word": "kilometres",
+  "start": 40.364,
+  "end": 40.785
+ },
+ {
+  "word": "home.",
+  "start": 40.825,
+  "end": 41.054
+ },
+ {
+  "word": "It",
+  "start": 41.054,
+  "end": 41.148
+ },
+ {
+  "word": "was",
+  "start": 41.188,
+  "end": 41.313
+ },
+ {
+  "word": "like",
+  "start": 41.353,
+  "end": 41.51
+ },
+ {
+  "word": "dropping",
+  "start": 41.55,
+  "end": 41.831
+ },
+ {
+  "word": "your",
+  "start": 41.871,
+  "end": 42.028
+ },
+ {
+  "word": "phone",
+  "start": 42.068,
+  "end": 42.256
+ },
+ {
+  "word": "behind",
+  "start": 42.296,
+  "end": 42.515
+ },
+ {
+  "word": "a",
+  "start": 42.555,
+  "end": 42.617
+ },
+ {
+  "word": "sofa",
+  "start": 42.657,
+  "end": 42.814
+ },
+ {
+  "word": "in",
+  "start": 42.854,
+  "end": 42.948
+ },
+ {
+  "word": "the",
+  "start": 42.988,
+  "end": 43.113
+ },
+ {
+  "word": "shade,",
+  "start": 43.153,
+  "end": 43.372
+ },
+ {
+  "word": "then",
+  "start": 43.412,
+  "end": 43.569
+ },
+ {
+  "word": "texting",
+  "start": 43.609,
+  "end": 43.859
+ },
+ {
+  "word": "everything",
+  "start": 43.899,
+  "end": 44.244
+ },
+ {
+  "word": "before",
+  "start": 44.284,
+  "end": 44.503
+ },
+ {
+  "word": "the",
+  "start": 44.543,
+  "end": 44.668
+ },
+ {
+  "word": "battery",
+  "start": 44.708,
+  "end": 44.958
+ },
+ {
+  "word": "died.",
+  "start": 44.998,
+  "end": 45.186
+ },
+ {
+  "word": "Then",
+  "start": 45.186,
+  "end": 45.387
+ },
+ {
+  "word": "Philae",
+  "start": 45.427,
+  "end": 45.708
+ },
+ {
+  "word": "fell",
+  "start": 45.748,
+  "end": 45.948
+ },
+ {
+  "word": "silent",
+  "start": 45.988,
+  "end": 46.269
+ },
+ {
+  "word": "and",
+  "start": 46.309,
+  "end": 46.469
+ },
+ {
+  "word": "slept,",
+  "start": 46.509,
+  "end": 46.79
+ },
+ {
+  "word": "while",
+  "start": 46.83,
+  "end": 47.071
+ },
+ {
+  "word": "the",
+  "start": 47.111,
+  "end": 47.271
+ },
+ {
+  "word": "comet",
+  "start": 47.311,
+  "end": 47.552
+ },
+ {
+  "word": "carried",
+  "start": 47.592,
+  "end": 47.913
+ },
+ {
+  "word": "it",
+  "start": 47.953,
+  "end": 48.073
+ },
+ {
+  "word": "closer",
+  "start": 48.113,
+  "end": 48.394
+ },
+ {
+  "word": "to",
+  "start": 48.434,
+  "end": 48.555
+ },
+ {
+  "word": "the",
+  "start": 48.595,
+  "end": 48.755
+ },
+ {
+  "word": "Sun.",
+  "start": 48.795,
+  "end": 48.996
+ },
+ {
+  "word": "In",
+  "start": 48.996,
+  "end": 49.112
+ },
+ {
+  "word": "June",
+  "start": 49.152,
+  "end": 49.346
+ },
+ {
+  "word": "twenty",
+  "start": 49.386,
+  "end": 49.657
+ },
+ {
+  "word": "fifteen,",
+  "start": 49.697,
+  "end": 50.046
+ },
+ {
+  "word": "sunlight",
+  "start": 50.086,
+  "end": 50.434
+ },
+ {
+  "word": "finally",
+  "start": 50.474,
+  "end": 50.785
+ },
+ {
+  "word": "reached",
+  "start": 50.825,
+  "end": 51.135
+ },
+ {
+  "word": "it,",
+  "start": 51.175,
+  "end": 51.33
+ },
+ {
+  "word": "and",
+  "start": 51.37,
+  "end": 51.525
+ },
+ {
+  "word": "the",
+  "start": 51.565,
+  "end": 51.72
+ },
+ {
+  "word": "lost",
+  "start": 51.76,
+  "end": 51.953
+ },
+ {
+  "word": "lander",
+  "start": 51.993,
+  "end": 52.265
+ },
+ {
+  "word": "woke",
+  "start": 52.305,
+  "end": 52.498
+ },
+ {
+  "word": "and",
+  "start": 52.538,
+  "end": 52.693
+ },
+ {
+  "word": "called",
+  "start": 52.733,
+  "end": 53.005
+ },
+ {
+  "word": "Rosetta",
+  "start": 53.045,
+  "end": 53.355
+ },
+ {
+  "word": "again.",
+  "start": 53.395,
+  "end": 53.666
+ },
+ {
+  "word": "The",
+  "start": 53.666,
+  "end": 53.888
+ },
+ {
+  "word": "calls",
+  "start": 53.928,
+  "end": 54.26
+ },
+ {
+  "word": "faded",
+  "start": 54.3,
+  "end": 54.633
+ },
+ {
+  "word": "that",
+  "start": 54.673,
+  "end": 54.95
+ },
+ {
+  "word": "July.",
+  "start": 54.99,
+  "end": 55.323
+ },
+ {
+  "word": "A",
+  "start": 55.323,
+  "end": 55.402
+ },
+ {
+  "word": "year",
+  "start": 55.442,
+  "end": 55.639
+ },
+ {
+  "word": "later,",
+  "start": 55.679,
+  "end": 55.956
+ },
+ {
+  "word": "Rosetta",
+  "start": 55.996,
+  "end": 56.312
+ },
+ {
+  "word": "photographed",
+  "start": 56.352,
+  "end": 56.866
+ },
+ {
+  "word": "Philae",
+  "start": 56.906,
+  "end": 57.182
+ },
+ {
+  "word": "lying",
+  "start": 57.222,
+  "end": 57.459
+ },
+ {
+  "word": "on",
+  "start": 57.499,
+  "end": 57.618
+ },
+ {
+  "word": "its",
+  "start": 57.658,
+  "end": 57.816
+ },
+ {
+  "word": "side",
+  "start": 57.856,
+  "end": 58.054
+ },
+ {
+  "word": "in",
+  "start": 58.094,
+  "end": 58.212
+ },
+ {
+  "word": "a",
+  "start": 58.252,
+  "end": 58.331
+ },
+ {
+  "word": "crack.",
+  "start": 58.371,
+  "end": 58.648
+ },
+ {
+  "word": "Soon",
+  "start": 58.648,
+  "end": 58.866
+ },
+ {
+  "word": "afterwards,",
+  "start": 58.906,
+  "end": 59.429
+ },
+ {
+  "word": "Rosetta",
+  "start": 59.469,
+  "end": 59.818
+ },
+ {
+  "word": "ended",
+  "start": 59.858,
+  "end": 60.12
+ },
+ {
+  "word": "its",
+  "start": 60.16,
+  "end": 60.334
+ },
+ {
+  "word": "mission",
+  "start": 60.374,
+  "end": 60.723
+ },
+ {
+  "word": "nearby.",
+  "start": 60.763,
+  "end": 61.112
+ },
+ {
+  "word": "The",
+  "start": 61.112,
+  "end": 61.287
+ },
+ {
+  "word": "little",
+  "start": 61.327,
+  "end": 61.635
+ },
+ {
+  "word": "robot",
+  "start": 61.675,
+  "end": 61.938
+ },
+ {
+  "word": "had",
+  "start": 61.978,
+  "end": 62.154
+ },
+ {
+  "word": "bounced,",
+  "start": 62.194,
+  "end": 62.589
+ },
+ {
+  "word": "hidden,",
+  "start": 62.629,
+  "end": 62.981
+ },
+ {
+  "word": "and",
+  "start": 63.021,
+  "end": 63.196
+ },
+ {
+  "word": "still",
+  "start": 63.236,
+  "end": 63.5
+ },
+ {
+  "word": "made",
+  "start": 63.54,
+  "end": 63.759
+ },
+ {
+  "word": "history.",
+  "start": 63.799,
+  "end": 64.195
+ }
+]

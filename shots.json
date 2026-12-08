@@ -1,0 +1,81 @@
+{
+ "duration_s": 64.195,
+ "flash": [
+  174,
+  178
+ ],
+ "fps": 30,
+ "note": "1 hook lander bounces into cliff shadow, phones home golden, 2 Rosetta reaches comet after ten years, 3 Philae lets go, seven-hour fall, 4 touchdown exact, harpoons+thruster fail, 5 rebound kilometre-high, bounces across comet, 6 luckily survived, unluckily tilted in cliff shadow golden, 7 battery race, weak sunlight, 8 photographs, sniffs organics, data beam home, 9 phone behind sofa in shade analogy, 10 silent sleep toward Sun golden, 11 June 2015 wakes, calls Rosetta golden, 12 calls fade, found on side in crack, 13 Rosetta ends mission nearby golden, 14 callback bounced hidden history golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 174
+  },
+  {
+   "id": 2,
+   "a": 174,
+   "b": 343
+  },
+  {
+   "id": 3,
+   "a": 343,
+   "b": 480
+  },
+  {
+   "id": 4,
+   "a": 480,
+   "b": 628
+  },
+  {
+   "id": 5,
+   "a": 628,
+   "b": 762
+  },
+  {
+   "id": 6,
+   "a": 762,
+   "b": 937
+  },
+  {
+   "id": 7,
+   "a": 937,
+   "b": 1066
+  },
+  {
+   "id": 8,
+   "a": 1066,
+   "b": 1232
+  },
+  {
+   "id": 9,
+   "a": 1232,
+   "b": 1356
+  },
+  {
+   "id": 10,
+   "a": 1356,
+   "b": 1470
+  },
+  {
+   "id": 11,
+   "a": 1470,
+   "b": 1610
+  },
+  {
+   "id": 12,
+   "a": 1610,
+   "b": 1759
+  },
+  {
+   "id": 13,
+   "a": 1759,
+   "b": 1833
+  },
+  {
+   "id": 14,
+   "a": 1833,
+   "b": 1926
+  }
+ ]
+}
